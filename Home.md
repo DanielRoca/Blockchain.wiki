@@ -1,2 +1,2 @@
-### Blockchain Knowledge
+# Blockchain Knowledge
 ## Table of contents
